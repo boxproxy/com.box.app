@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BFR</string>
+    <string name="tile_service_label">BFR</string>
+    <string name="page_home_title">BFR</string>
+    <string name="notification_channel_status_name">BFR 状态</string>
+    <string name="notification_channel_status_description">BFR 服务的后台常驻状态通知</string>
+    <string name="home_error_root_body">本应用需要 Root 权限才能控制 BFR 服务</string>
+    <string name="proxy_selector_error_settings">无法读取 BFR 设置</string>
+    <string name="proxy_core_mihomo">Clash</string>
+    <string name="proxy_core_mihomo_smart">Clash</string>
+
+    <string name="tools_subscription_mihomo_urls_title">Clash 链接</string>
+    <string name="tools_subscription_mihomo_configs_title">Clash 配置</string>
+    <string name="tools_subscription_mihomo_provide_path_title">Clash 订阅路径</string>
+    <string name="tools_subscription_key_subscription_url_mihomo_subtitle">配置 Clash 订阅链接</string>
+    <string name="tools_subscription_key_name_provide_mihomo_config_subtitle">配置 Clash 订阅名称</string>
+    <string name="tools_subscription_key_mihomo_provide_path_subtitle">配置 Clash 订阅路径</string>
+</resources>

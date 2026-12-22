@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BFR</string>
+    <string name="tile_service_label">BFR</string>
+    <string name="page_home_title">BFR</string>
+    <string name="notification_channel_status_name">BFR Status</string>
+    <string name="notification_channel_status_description">Persistent status notification for BFR service</string>
+    <string name="home_error_root_body">This app requires root access to control BFR service.</string>
+    <string name="proxy_selector_error_settings">Cannot read BFR settings.</string>
+    <string name="about_link_telegram_url" translatable="false">https://t.me/nothing_taamarin</string>
+    <string name="proxy_core_mihomo">Clash</string>
+    <string name="proxy_core_mihomo_smart">Clash</string>
+
+    <string name="tools_subscription_mihomo_urls_title">Clash URLs</string>
+    <string name="tools_subscription_mihomo_configs_title">Clash configs</string>
+    <string name="tools_subscription_mihomo_provide_path_title">Clash provide path</string>
+    <string name="tools_subscription_key_subscription_url_mihomo_subtitle">Clash subscription URLs</string>
+    <string name="tools_subscription_key_name_provide_mihomo_config_subtitle">Clash provided config names</string>
+    <string name="tools_subscription_key_mihomo_provide_path_subtitle">Clash provide path</string>
+</resources>
